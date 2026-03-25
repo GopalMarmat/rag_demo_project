@@ -1,0 +1,19 @@
+RAG_Project
+│
+├── data.txt
+├── chroma_db/
+│
+├── load_documents.py
+├── chunk_documents.py
+├── create_embeddings.py
+├── vector_store.py
+├── retriever.py
+├── rag_pipeline.py
+│
+└── requirements.txt
+
+
+## Task for you:
+1. User Try Exception
+2. Explore Different Documents, different Chunking Techniques, different Embedding Method, Different VectoreStore, different retriver search method.
+3. Make report comparing response from different methods
